@@ -1,12 +1,36 @@
 # Changelog
 
-## [v4.0.6](https://github.com/geertmeersman/ev-charger-server/tree/v4.0.6) (2026-11-19)
+## [v4.0.7](https://github.com/geertmeersman/ev-charger-server/tree/v4.0.7) (2026-12-12)
 
-[Full Changelog](https://github.com/geertmeersman/ev-charger-server/compare/v4.0.5...v4.0.6)
+[Full Changelog](https://github.com/geertmeersman/ev-charger-server/compare/v4.0.5...v4.0.7)
+
+**Merged pull requests:**
+
+- chore\(deps\): bump bcrypt from 5.0.0 to 5.1.0 [\#190](https://github.com/geertmeersman/ev-charger-server/pull/190) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump passlib from 1.9.5 to 1.9.6 [\#189](https://github.com/geertmeersman/ev-charger-server/pull/189) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump uvicorn from 0.54.0 to 0.55.0 [\#188](https://github.com/geertmeersman/ev-charger-server/pull/188) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump reportlab from 5.1.2 to 5.1.3 [\#187](https://github.com/geertmeersman/ev-charger-server/pull/187) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump fastapi from 0.165.0 to 0.165.2 [\#186](https://github.com/geertmeersman/ev-charger-server/pull/186) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump svglib from 2.4.0 to 2.5.0 [\#185](https://github.com/geertmeersman/ev-charger-server/pull/185) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump reportlab from 5.1.0 to 5.1.2 [\#184](https://github.com/geertmeersman/ev-charger-server/pull/184) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump httpx from 0.28.1 to 0.29.0 [\#183](https://github.com/geertmeersman/ev-charger-server/pull/183) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump passlib from 1.7.4 to 1.9.5 [\#182](https://github.com/geertmeersman/ev-charger-server/pull/182) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump github/codeql-action from 4.39.4 to 4.39.5 [\#181](https://github.com/geertmeersman/ev-charger-server/pull/181) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump email-validator from 2.3.0 to 2.4.0 [\#180](https://github.com/geertmeersman/ev-charger-server/pull/180) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump sqlalchemy from 2.1.8 to 2.1.9 [\#179](https://github.com/geertmeersman/ev-charger-server/pull/179) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump pydantic from 2.14.3 to 2.14.4 [\#178](https://github.com/geertmeersman/ev-charger-server/pull/178) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump python-multipart from 0.0.33 to 0.0.34 [\#177](https://github.com/geertmeersman/ev-charger-server/pull/177) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump ruff from 0.17.5 to 0.17.6 [\#176](https://github.com/geertmeersman/ev-charger-server/pull/176) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump fastapi from 0.162.7 to 0.165.0 [\#175](https://github.com/geertmeersman/ev-charger-server/pull/175) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump github/codeql-action from 4.39.3 to 4.39.4 [\#174](https://github.com/geertmeersman/ev-charger-server/pull/174) ([dependabot[bot]](https://github.com/apps/dependabot))
 
 ## [v4.0.5](https://github.com/geertmeersman/ev-charger-server/tree/v4.0.5) (2026-11-19)
 
-[Full Changelog](https://github.com/geertmeersman/ev-charger-server/compare/v4.0.4...v4.0.5)
+[Full Changelog](https://github.com/geertmeersman/ev-charger-server/compare/v4.0.6...v4.0.5)
+
+## [v4.0.6](https://github.com/geertmeersman/ev-charger-server/tree/v4.0.6) (2026-11-19)
+
+[Full Changelog](https://github.com/geertmeersman/ev-charger-server/compare/v4.0.4...v4.0.6)
 
 **Implemented enhancements:**
 
