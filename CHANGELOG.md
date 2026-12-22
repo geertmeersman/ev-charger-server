@@ -1,8 +1,21 @@
 # Changelog
 
+## [v4.0.8](https://github.com/geertmeersman/ev-charger-server/tree/v4.0.8) (2026-12-22)
+
+[Full Changelog](https://github.com/geertmeersman/ev-charger-server/compare/v4.0.7...v4.0.8)
+
+**Merged pull requests:**
+
+- chore\(deps\): bump python-multipart from 0.0.34 to 0.0.37 [\#202](https://github.com/geertmeersman/ev-charger-server/pull/202) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump sqlalchemy from 2.1.9 to 2.1.10 [\#195](https://github.com/geertmeersman/ev-charger-server/pull/195) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump fastapi from 0.165.2 to 0.168.0 [\#194](https://github.com/geertmeersman/ev-charger-server/pull/194) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump ruff from 0.17.6 to 0.17.7 [\#193](https://github.com/geertmeersman/ev-charger-server/pull/193) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump uvicorn from 0.55.0 to 0.56.0 [\#192](https://github.com/geertmeersman/ev-charger-server/pull/192) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump github/codeql-action from 4.39.5 to 4.39.6 [\#191](https://github.com/geertmeersman/ev-charger-server/pull/191) ([dependabot[bot]](https://github.com/apps/dependabot))
+
 ## [v4.0.7](https://github.com/geertmeersman/ev-charger-server/tree/v4.0.7) (2026-12-12)
 
-[Full Changelog](https://github.com/geertmeersman/ev-charger-server/compare/v4.0.5...v4.0.7)
+[Full Changelog](https://github.com/geertmeersman/ev-charger-server/compare/v4.0.6...v4.0.7)
 
 **Merged pull requests:**
 
@@ -24,13 +37,13 @@
 - chore\(deps\): bump fastapi from 0.162.7 to 0.165.0 [\#175](https://github.com/geertmeersman/ev-charger-server/pull/175) ([dependabot[bot]](https://github.com/apps/dependabot))
 - chore\(deps\): bump github/codeql-action from 4.39.3 to 4.39.4 [\#174](https://github.com/geertmeersman/ev-charger-server/pull/174) ([dependabot[bot]](https://github.com/apps/dependabot))
 
-## [v4.0.5](https://github.com/geertmeersman/ev-charger-server/tree/v4.0.5) (2026-11-19)
-
-[Full Changelog](https://github.com/geertmeersman/ev-charger-server/compare/v4.0.6...v4.0.5)
-
 ## [v4.0.6](https://github.com/geertmeersman/ev-charger-server/tree/v4.0.6) (2026-11-19)
 
-[Full Changelog](https://github.com/geertmeersman/ev-charger-server/compare/v4.0.4...v4.0.6)
+[Full Changelog](https://github.com/geertmeersman/ev-charger-server/compare/v4.0.5...v4.0.6)
+
+## [v4.0.5](https://github.com/geertmeersman/ev-charger-server/tree/v4.0.5) (2026-11-19)
+
+[Full Changelog](https://github.com/geertmeersman/ev-charger-server/compare/v4.0.4...v4.0.5)
 
 **Implemented enhancements:**
 
