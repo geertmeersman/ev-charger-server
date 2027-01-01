@@ -7,7 +7,7 @@ jinja2==3.1.6
 
 python-multipart==0.0.37
 email-validator==2.4.0
-apscheduler==3.11.3
+apscheduler==3.11.4
 aiofiles==25.1.0
 itsdangerous==2.2.0
 
